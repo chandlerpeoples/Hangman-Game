@@ -1,0 +1,16 @@
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\bin\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.exe
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\bin\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.deps.json
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\bin\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.runtimeconfig.json
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\bin\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.runtimeconfig.dev.json
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\bin\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.dll
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\bin\Debug\net5.0\ref\mis221-snowman-lab-chandlerpeoples.dll
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\bin\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.pdb
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.csproj.AssemblyReference.cache
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.AssemblyInfoInputs.cache
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.AssemblyInfo.cs
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.csproj.CoreCompileInputs.cache
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.dll
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\ref\mis221-snowman-lab-chandlerpeoples.dll
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.pdb
+C:\Users\chand\SnowmanLabTurnIn\mis221-snowman-lab-chandlerpeoples\obj\Debug\net5.0\mis221-snowman-lab-chandlerpeoples.genruntimeconfig.cache
